@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="7.0"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   ExtensionBundleId="com.dorkindustry.dropai"
+                   ExtensionBundleName="Drop AI"
+                   ExtensionBundleVersion="1.0">
+  <ExtensionList>
+    <Extension Id="com.dorkindustry.dropai" Version="1.0" />
+  </ExtensionList>
+  <ExecutionEnvironment>
+    <HostList>
+      <Host Name="PPRO" Version="[15.0,99.9]" />
+    </HostList>
+    <LocaleList>
+      <Locale Code="All" />
+    </LocaleList>
+    <RequiredRuntimeList>
+      <RequiredRuntime Name="CSXS" Version="11.0" />
+    </RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList>
+    <Extension Id="com.dorkindustry.dropai">
+      <DispatchInfo>
+        <Resources>
+          <MainPath>./index.html</MainPath>
+          <ScriptPath>./jsx/premiere-lib.jsx</ScriptPath>
+          <CEFCommandLine>
+            <Parameters></Parameters>
+          </CEFCommandLine>
+        </Resources>
+        <Lifecycle>
+          <AutoVisible>true</AutoVisible>
+        </Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>Drop AI</Menu>
+          <Geometry>
+            <Size>
+              <Height>
+                <Min>380</Min>
+                <Max>1200</Max>
+              </Height>
+              <Width>
+                <Min>280</Min>
+                <Max>800</Max>
+              </Width>
+            </Size>
+            <MaxSize>
+              <Height>1200</Height>
+              <Width>800</Width>
+            </MaxSize>
+            <MinSize>
+              <Height>380</Height>
+              <Width>280</Width>
+            </MinSize>
+            <DefaultSize>
+              <Height>560</Height>
+              <Width>380</Width>
+            </DefaultSize>
+          </Geometry>
+          <Icons>
+            <DefaultIcon>./icons/icon-normal.png</DefaultIcon>
+            <NormalIcon>./icons/icon-normal.png</NormalIcon>
+            <RollOverIcon>./icons/icon-rollover.png</RollOverIcon>
+            <DarkNormalIcon>./icons/icon-dark-normal.png</DarkNormalIcon>
+            <DarkRollOverIcon>./icons/icon-dark-rollover.png</DarkRollOverIcon>
+          </Icons>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+  </DispatchInfoList>
+</ExtensionManifest>

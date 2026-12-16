@@ -1,0 +1,76 @@
+{
+  "assetTypes": [
+    {
+      "compatibleHosts": [
+        "aftereffects"
+      ],
+      "label": "After Effects comps",
+      "type": "ae-comp"
+    },
+    {
+      "compatibleHosts": [
+        "premiere",
+        "animate",
+        "aftereffects"
+      ],
+      "label": "Music",
+      "type": "music"
+    },
+    {
+      "compatibleHosts": [
+        "premiere",
+        "animate",
+        "aftereffects"
+      ],
+      "label": "B-roll video",
+      "type": "broll"
+    },
+    {
+      "compatibleHosts": [
+        "premiere",
+        "animate",
+        "aftereffects"
+      ],
+      "label": "Images",
+      "type": "images"
+    }
+  ],
+  "builtin": true,
+  "cepPanel": {
+    "dir": "cep",
+    "dirName": "DropAIAfterEffects",
+    "extensionId": "com.dorkindustry.dropai.aftereffects",
+    "extraDirs": [
+      "jsx"
+    ]
+  },
+  "description": "Drop AI control for After Effects via CEP panel + ExtendScript: project/comp/layer inspection, kinetic-title comp authoring (template factory), text+timing comp builds, shared-media import and placement, render-queue operations, and a scanned ExtendScript escape hatch. PROVISIONAL: minHostVersion 24.0 and all AE DOM behaviour are unvalidated pending boss-machine install (AE installed and licensed). After Effects scripting cannot export .mogrt files — that step stays manual; comps render to transparent video for Premiere V2/V3 instead.",
+  "hostApp": "After Effects",
+  "hostId": "aftereffects",
+  "id": "aftereffects",
+  "integrity": {
+    "sha256": {
+      "cep/CSXS/manifest.xml": "2b23387d51a4f87c33a05649ede13e07544d67ee8f255789a46f470a68f67400",
+      "cep/css/styles.css": "fc4158b3430ddf17a4e30e60b5f8fac13b486906872f734843c5880d199ac41d",
+      "cep/index.html": "2dee415ad88886d018f495e3603d2272b87ca34f2ba167e4034ce5db46c87e36",
+      "cep/js/CSInterface.js": "d940cbc991553b4885d1b3b04d99c17f448041a738a12cc0b24ce688ace2d263",
+      "cep/js/main.js": "75c88dcadaa1bc37612e829961f92db2d80d6fac6ea2a140d48984e6994d77ee",
+      "jsx/aftereffects-lib.jsx": "a852f8f38497beefa2740b2e4dacf220d98b6f461bddfbae08a7306991738f21",
+      "mcp/aftereffects-tools.js": "cc3c0d5a83cc387e1cfbd14cf019b7c02d3402599b676181788ace6af1a1eb89",
+      "mcp/jsx-danger.js": "a5245bb0b2bf4879a8ea5e38a54aa1fa55bfe28cd2666b0116b3edbd6c773908",
+      "plugin.json": "1c3728b52c768135bb6892a9504daf8ee62bbbaf0bfb146731557a35b6f4146d"
+    }
+  },
+  "jsEngine": "extendscript",
+  "manifestVersion": 1,
+  "mcp": {
+    "module": "mcp/aftereffects-tools.js",
+    "registerExport": "registerPluginTools"
+  },
+  "minHostVersion": "24.0",
+  "name": "After Effects",
+  "ui": {
+    "sectionTitle": "After Effects"
+  },
+  "version": "1.0.0"
+}

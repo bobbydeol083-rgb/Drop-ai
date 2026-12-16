@@ -1,26 +1,27 @@
 {
-  "dependencies": {
-    "@drop-ai/assets": "0.1.0",
-    "@drop-ai/common": "0.1.0",
-    "@drop-ai/knowledge": "0.1.0",
-    "@drop-ai/storage": "0.1.0",
-    "electron-updater": "^6.1.8",
-    "unzipper": "^0.12.5",
-    "ws": "^8.18.0"
+  "description": "Drop AI \u2014 production Premiere Pro MCP agent. Copyright by Dork Industry.",
+  "engines": {
+    "node": ">=20"
   },
-  "description": "Drop AI desktop launcher (Electron). Copyright by Dork Industry.",
-  "devDependencies": {
-    "electron": "^33.0.0",
-    "electron-builder": "^25.1.8"
-  },
-  "description": "Drop AI desktop launcher (Electron). Copyright by Dork Industry.",
-  "main": "main.js",
-  "name": "@drop-ai/launcher",
+  "name": "drop-ai",
   "private": true,
   "scripts": {
-    "dev": "electron .",
-    "start": "electron ."
+    "dev:launcher": "npm run dev --workspace @drop-ai/launcher",
+    "start:mcp": "node packages/mcp-server/index.js",
+    "start:relay": "node packages/relay/index.js",
+    "start:http": "node packages/mcp-server/http-server.js",
+    "test": "vitest run"
   },
   "type": "module",
-  "version": "3.0.35"
+  "version": "3.0.44",
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {
+    "@lancedb/lancedb": "^0.39.0",
+    "pdfjs-dist": "^6.4.299"
+  }
 }

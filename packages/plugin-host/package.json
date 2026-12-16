@@ -1,0 +1,1 @@
+{"description":"Drop AI plugin host: plugin.json manifest validation, plugin discovery, integrity verification, plugin install/uninstall, and the MCP tool registry. Copyright by Dork Industry.","engines":{"node":">=20"},"exports":{".":"./src/index.js"},"main":"src/index.js","name":"@drop-ai/plugin-host","type":"module","version":"0.1.0"}

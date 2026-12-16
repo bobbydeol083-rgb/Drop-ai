@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Drop AI</title>
+<link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+<div class="wrap" id="main-wrap">
+  <div class="header">
+    <img id="logo-img" class="logo-img" src="./icons/icon-normal.png" alt="Drop AI">
+    <div class="logo logo-fallback" id="logo-fallback">D</div>
+    <div class="title">
+      <h1>DROP AI</h1>
+      <div class="mode" id="statusText">Premiere Pro Agent</div>
+    </div>
+    <button id="btn-reconnect" class="reconnect-btn" title="Reconnect to relay">↻ <span id="statusDot" class="status-dot"></span><span id="reconnect-label">Reconnect</span></button>
+  </div>
+
+  <div class="hero">
+    <div class="row">
+      <div class="claude-icon">✳</div>
+      <div class="info">
+        <div class="powered">POWERED BY CLAUDE</div>
+        <div class="name">AI Edit Mode</div>
+      </div>
+    </div>
+    <div class="desc">Rough cuts, style transfer, captions &amp; edit decisions — right inside Premiere Pro. Local, no cloud.</div>
+    <button class="btn-claude" id="btn-ask-claude">Open Claude Desktop</button>
+  </div>
+
+  <div class="section">
+    <div class="section-title">AI Tools</div>
+    <div class="tool-grid">
+      <div class="tool-card" id="btn-detect-broll">
+        <span class="badge ai">AI</span>
+        <div class="icon">🎬</div>
+        <div class="name">Detect B-roll</div>
+        <div class="hint">Find cutaway segments in timeline footage</div>
+      </div>
+      <div class="tool-card" id="btn-style-transfer">
+        <span class="badge ai">AI</span>
+        <div class="icon">🎨</div>
+        <div class="name">Style Transfer</div>
+        <div class="hint">Apply a reference video's look &amp; pacing</div>
+      </div>
+      <div class="tool-card" id="btn-transcribe">
+        <span class="badge ai">AI</span>
+        <div class="icon">🎙</div>
+        <div class="name">Transcribe</div>
+        <div class="hint">Whisper captions for your footage</div>
+      </div>
+      <div class="tool-card" id="btn-captions">
+        <span class="badge ai">AI</span>
+        <div class="icon">💬</div>
+        <div class="name">Captions</div>
+        <div class="hint">Styled kinetic captions overlay</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Free Tools</div>
+    <div class="tool-grid">
+      <div class="tool-card" id="btn-silence-cut">
+        <span class="badge">Free</span>
+        <div class="icon">✂️</div>
+        <div class="name">Silence Cutter</div>
+        <div class="hint">Remove dead air from timeline</div>
+      </div>
+      <div class="tool-card" id="btn-refresh-assets">
+        <span class="badge">Free</span>
+        <div class="icon">📦</div>
+        <div class="name">Library</div>
+        <div class="hint">Your presets, LUTs &amp; MOGRTs</div>
+      </div>
+      <div class="tool-card" id="btn-transitions">
+        <span class="badge">Free</span>
+        <div class="icon">🔀</div>
+        <div class="name">Transitions</div>
+        <div class="hint">Quick-apply transitions</div>
+      </div>
+      <div class="tool-card" id="btn-reframe">
+        <span class="badge">Free</span>
+        <div class="icon">📱</div>
+        <div class="name">Auto Reframe</div>
+        <div class="hint">Horizontal to vertical</div>
+      </div>
+      <div class="tool-card" id="btn-ai-chat">
+        <span class="badge ai">AI</span>
+        <div class="icon">💬</div>
+        <div class="name">AI Chat</div>
+        <div class="hint">Ask Drop AI anything</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Activity</div>
+    <div id="log"></div>
+  </div>
+
+  <!-- Tool screen: dedicated per-tool screen hosting the active tool's
+       settings and results (replaces the inline sections on the hub). -->
+  <div id="view-tool" class="lib-view tool-view" hidden>
+    <div class="tool-head">
+      <button id="tool-back" class="tool-back" title="Back">‹ Back</button>
+      <div id="tool-view-title" class="tool-title">Tool</div>
+    </div>
+    <div class="tool-body">
+      <div class="section" id="broll-section">
+        <div class="section-title">B-roll Segments</div>
+        <div id="broll-status"></div>
+        <div id="broll-list"></div>
+      </div>
+      <div class="section" id="action-section">
+        <div class="section-title" id="action-title">Action</div>
+        <div id="action-status"></div>
+        <div id="action-list" class="action-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Library view: EffectsFlow-style — sidebar + asset grid -->
+  <div id="view-library" class="lib-view ef-lib" hidden>
+    <div class="ef-topbar">
+      <button id="lib-back" class="ef-back-btn" title="Back">‹</button>
+      <span class="ef-brand">Drop AI</span>
+      <div class="ef-search-wrap">
+        <span class="ef-search-icon">⌕</span>
+        <input id="lib-search" class="ef-search" type="search" placeholder="Search…" autocomplete="off">
+      </div>
+      <button id="lib-refresh" class="ef-icon-btn" title="Refresh assets">↻</button>
+      <button id="lib-upload-btn" class="ef-icon-btn" title="Upload to User Library">⤴</button>
+      <input type="file" id="lib-upload-input" hidden multiple>
+    </div>
+    <div class="ef-body">
+      <aside class="ef-sidebar">
+        <div class="ef-source-tabs">
+          <button id="tab-premiere-assets" class="ef-source-tab active">Premiere Pro Assets</button>
+          <button id="tab-user-library" class="ef-source-tab">User Library</button>
+        </div>
+        <div id="lib-cats" class="ef-cat-list"></div>
+        <div class="ef-sidebar-foot">
+          <div id="lib-status" class="ef-status"></div>
+        </div>
+      </aside>
+      <main class="ef-main">
+        <div id="lib-grid" class="ef-grid"></div>
+      </main>
+    </div>
+  </div>
+
+  <!-- AI Chat view: full-panel chat overlay, relayed to the launcher's backend LLM -->
+  <div id="view-chat" class="lib-view" hidden>
+    <div class="lib-head">
+      <button id="chat-back" class="lib-back">‹ Back</button>
+      <div class="lib-title">AI Chat</div>
+    </div>
+    <div id="chat-messages" class="chat-messages"></div>
+    <div id="chat-typing" class="chat-typing" hidden><span class="spinner"></span><span>Drop AI is thinking…</span></div>
+    <div class="chat-input-row">
+      <input id="chat-input" class="chat-input" type="text" placeholder="Ask Drop AI anything…" autocomplete="off">
+      <button id="chat-send" class="chat-send">Send</button>
+    </div>
+  </div>
+</div>
+<script src="./js/CSInterface.js"></script>
+<script src="./js/library-view-model.js"></script>
+<script src="./js/jsx-builders.js"></script>
+<script src="./js/main.js"></script>
+<script src="./js/panel-actions.js"></script>
+</body>
+</html>

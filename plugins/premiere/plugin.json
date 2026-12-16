@@ -1,0 +1,125 @@
+{
+  "assetTypes": [
+    {
+      "compatibleHosts": [
+        "premiere"
+      ],
+      "label": ".mogrt titles",
+      "type": "mogrt"
+    },
+    {
+      "compatibleHosts": [
+        "premiere"
+      ],
+      "label": "Caption styles",
+      "type": "caption-styles"
+    },
+    {
+      "compatibleHosts": [
+        "premiere"
+      ],
+      "label": "LUTs (.cube)",
+      "type": "lut"
+    },
+    {
+      "compatibleHosts": [
+        "premiere"
+      ],
+      "label": "Export presets (.epr)",
+      "type": "export-presets"
+    },
+    {
+      "compatibleHosts": [
+        "premiere",
+        "animate"
+      ],
+      "label": "Music",
+      "type": "music"
+    },
+    {
+      "compatibleHosts": [
+        "premiere",
+        "animate"
+      ],
+      "label": "B-roll video",
+      "type": "broll"
+    },
+    {
+      "compatibleHosts": [
+        "premiere",
+        "animate"
+      ],
+      "label": "Images",
+      "type": "images"
+    }
+  ],
+  "builtin": true,
+  "cepPanel": {
+    "dir": "cep",
+    "dirName": "DropAI",
+    "extensionId": "com.dorkindustry.dropai",
+    "extraDirs": [
+      "jsx"
+    ]
+  },
+  "description": "Drop AI control for Premiere Pro via CEP panel + ExtendScript: project/sequence inspection, media import, timeline editing, asset placement, Adobe Media Encoder export jobs, and a scanned ExtendScript escape hatch.",
+  "hostApp": "Premiere Pro",
+  "hostId": "premiere",
+  "id": "premiere",
+  "integrity": {
+    "sha256": {
+      "cep/CSXS/manifest.xml": "1e1e201f07b4768fbff8370b7e90858e7fda77c3174925308845659cb21ffb48",
+      "cep/INSTALL.md": "01a46f0725b7870690b8228b1210e8a596fc0e7a694353a906dc9da417991d3b",
+      "cep/icons/icon-dark-normal.png": "395a98293efa297c76f177c039f973e1846547f1e268dd2b763b781678719c8a",
+      "cep/icons/icon-dark-rollover.png": "672789f01e481aabe83230f1fa1e574f4ef2cff5bc666165027fd870bf996433",
+      "cep/icons/icon-normal.png": "600508897601b29534b2d610dbdbddbf0d2d31a73ec5eec3faa845989da50971",
+      "cep/icons/icon-rollover.png": "5ee71ea006d99051fb9907c701392f18dc6ffb2949487cc0d46822f015efca4f",
+      "cep/index.html": "5bdc2a2799ec7a843a5ca249d249f063e335f815e2a89d4e3f8f3d48d8269c31",
+      "cep/js/CSInterface.js": "d940cbc991553b4885d1b3b04d99c17f448041a738a12cc0b24ce688ace2d263",
+      "cep/js/jsx-builders.js": "735c5dd845c92756695e42f9f31cd3e6c00632d55dae3d1362dd9676a8411c31",
+      "cep/js/library-view-model.js": "8595537395c26783d5f105e571f4f01c92ea651dd2b1358dae7ba10d7aa65524",
+      "cep/js/main.js": "a7b2182c41986791f95cd32046c683dfe9a97f237f5b1da972874cc27b257d6f",
+      "cep/js/panel-actions.js": "57a8cd9c18a659e5a3caae245c4d4a47c381542740bcbc3e7581378d03198508",
+      "donor/README.md": "30ec63b19a81f1c5dad0a194451979100df8f52ee2620a073d0532da4a7e866b",
+      "jsx/premiere-lib.jsx": "94045d2055d0c56c4f75c285591c5438e5bfb78527e957f5b0d8a286a1e27413",
+      "mcp/asset-place.js": "ee78aad1d5c2e955d15cddd1b18c97c60521e8bd0fc34b4d80944640467efc39",
+      "mcp/broll-selects.js": "efcf6fae94383ea6c200f85127c51a04fbe51050503fd5dc2fa8497ef3cc23a4",
+      "mcp/danger.js": "b0126b6e8cd3972aa937f72543ca1127c705787f85114e2894aaa1d8ffccfc8a",
+      "mcp/edit-tools.js": "c15970082b57f9c51d9e343770c548054434365be47fe79542c4ce84e5c57298",
+      "mcp/effect-stacks.js": "b20d12e5236e0357d04ca885bbc9d4b9c28974bebdcf600bd0fdbe3d98ea02dc",
+      "mcp/export-jobs.js": "f42fc748d950571610d665c56ccb83ac503443df2df489fb43c6713a14830a65",
+      "mcp/export-tools.js": "d7bd0afd2352357d27f7119e476aa281629f1cc80b8988845d60aa9a1276ec46",
+      "mcp/filler-words.js": "7581cf2897fc6d2f127f7eb2c83bfe767246d9a16a5d34eda1ecfa6208b274c6",
+      "mcp/index.js": "d642731eb3184524ae2faace73f387990f230ad520047fcf9ee298a311ac8c64",
+      "mcp/phase-c-tools.js": "238badae45800b8c59a4f15659659ce5d9d7f559636d267cf51af2ee52a8f428",
+      "mcp/silence-cutter.js": "cda96ee169ba0d3cc848ef5485f7e3896af2d0e6cb128427dd529d526fb2beea",
+      "mcp/tools.js": "4c9b4b97e6f0ff04a961edb51e91221320ce58349979f3f64c8a4da8b456f504",
+      "mcp/transcript-store.js": "eaa08e15bf762cae108c8cc5e16f359218c753d0ecb3ab45f842cf9cf500ebe5",
+      "mcp/zooms.js": "c0cde7ba6956c25a76fbed3376a4a4d382db224d09617f01662b8ac23eff3e6d",
+      "plugin.json": "b1b252933b2365b6b237737c4bf04c0a92a61a07a8332ede321d5b1dcedb883d",
+      "mcp/phase-d.js": "15b4a9cbc1b903f7088647a4c9e934242b9c49949eb4d954da155ea5114fa5de",
+      "mcp/phase-d-tools.js": "e633542ba7da72e5ed30fa612f3d25e33770e41299cd3d2f57ca1b366f16a55f",
+      "mcp/support.js": "0bb228bafd36f351be0995d032b586efaa4540766d830cdf54a9311dcf7f3a8a",
+      "mcp/support-tools.js": "1673f81b5399f39c099e515b34cce73c2e33e9a94ee5c1d0b6ee8139e76fbea0",
+      "cep/css/styles.css": "7827c523e3ed5ef8a55d7919aec6a5c6b212631540b72d66c205f01d834d1e14"
+    }
+  },
+  "jsEngine": "extendscript",
+  "manifestVersion": 1,
+  "mcp": {
+    "module": "mcp/index.js",
+    "registerExport": "registerPluginTools"
+  },
+  "minHostVersion": "24.0",
+  "name": "Premiere Pro",
+  "ui": {
+    "sectionTitle": "Premiere Pro",
+    "tabs": [
+      {
+        "id": "overview",
+        "title": "Overview"
+      }
+    ]
+  },
+  "version": "3.0.0"
+}

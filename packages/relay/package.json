@@ -1,0 +1,1 @@
+{"bin":{"drop-ai-relay":"index.js"},"dependencies":{"@drop-ai/common":"0.1.0","ws":"^8.18.0"},"description":"Drop AI WebSocket relay between the MCP server and the Premiere Pro CEP panel. Copyright by Dork Industry.","name":"@drop-ai/relay","type":"module","version":"0.1.0"}

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Drop AI — After Effects CEP panel manifest. Copyright by Dork Industry.
+     CSXS host name for After Effects is "AEFT" (Adobe's CEP host table).
+     Version range covers After Effects 2024 (v24, the manifest's
+     minHostVersion, flagged PROVISIONAL pending boss-machine validation)
+     through future releases. The AEFT host name, the range floor, and the
+     ScriptPath load behaviour are all UNVERIFIED on a real AE build —
+     confirm on his machine (AE installed and licensed) before claiming
+     the panel loads. -->
+<ExtensionManifest Version="7.0"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   ExtensionBundleId="com.dorkindustry.dropai.aftereffects"
+                   ExtensionBundleName="Drop AI After Effects"
+                   ExtensionBundleVersion="1.0">
+  <ExtensionList>
+    <Extension Id="com.dorkindustry.dropai.aftereffects" Version="1.0" />
+  </ExtensionList>
+  <ExecutionEnvironment>
+    <HostList>
+      <Host Name="AEFT" Version="[24.0,99.9]" />
+    </HostList>
+    <LocaleList>
+      <Locale Code="All" />
+    </LocaleList>
+    <RequiredRuntimeList>
+      <RequiredRuntime Name="CSXS" Version="11.0" />
+    </RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList>
+    <Extension Id="com.dorkindustry.dropai.aftereffects">
+      <DispatchInfo>
+        <Resources>
+          <MainPath>./index.html</MainPath>
+          <ScriptPath>./jsx/aftereffects-lib.jsx</ScriptPath>
+          <CEFCommandLine>
+            <Parameters></Parameters>
+          </CEFCommandLine>
+        </Resources>
+        <Lifecycle>
+          <AutoVisible>true</AutoVisible>
+        </Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>Drop AI</Menu>
+          <Geometry>
+            <Size>
+              <Height>
+                <Min>380</Min>
+                <Max>1200</Max>
+              </Height>
+              <Width>
+                <Min>280</Min>
+                <Max>800</Max>
+              </Width>
+            </Size>
+            <MaxSize>
+              <Height>1200</Height>
+              <Width>800</Width>
+            </MaxSize>
+            <MinSize>
+              <Height>380</Height>
+              <Width>280</Width>
+            </MinSize>
+            <DefaultSize>
+              <Height>560</Height>
+              <Width>380</Width>
+            </DefaultSize>
+          </Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+  </DispatchInfoList>
+</ExtensionManifest>

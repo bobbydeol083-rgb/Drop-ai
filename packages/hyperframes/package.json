@@ -1,0 +1,15 @@
+{
+  "name": "@drop-ai/hyperframes",
+  "version": "3.0.0",
+  "description": "Drop AI HyperFrames: HTML/CSS/JS to transparent video renderer. Copyright by Dork Industry.",
+  "type": "module",
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./captions": "./captions.js",
+    "./render": "./render.js"
+  }
+}

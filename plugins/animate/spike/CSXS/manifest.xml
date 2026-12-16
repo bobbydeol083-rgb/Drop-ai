@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Drop AI — Animate round-trip SPIKE panel (Windows verification only).
+     This is a diagnostic panel, not a product surface. Install it manually
+     per docs/animate-verify-windows.md. -->
+<ExtensionManifest Version="7.0"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   ExtensionBundleId="com.dorkindustry.dropai.animate.spike"
+                   ExtensionBundleName="DropAI Animate Spike"
+                   ExtensionBundleVersion="1.0">
+  <ExtensionList>
+    <Extension Id="com.dorkindustry.dropai.animate.spike" Version="1.0" />
+  </ExtensionList>
+  <ExecutionEnvironment>
+    <HostList>
+      <Host Name="FLPR" Version="[21.0,99.9]" />
+    </HostList>
+    <LocaleList>
+      <Locale Code="All" />
+    </LocaleList>
+    <RequiredRuntimeList>
+      <RequiredRuntime Name="CSXS" Version="11.0" />
+    </RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList>
+    <Extension Id="com.dorkindustry.dropai.animate.spike">
+      <DispatchInfo>
+        <Resources>
+          <MainPath>./index.html</MainPath>
+          <ScriptPath>./jsfl/animate-lib.jsfl</ScriptPath>
+          <CEFCommandLine>
+            <Parameters></Parameters>
+          </CEFCommandLine>
+        </Resources>
+        <Lifecycle>
+          <AutoVisible>true</AutoVisible>
+        </Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>DropAI Animate Spike</Menu>
+          <Geometry>
+            <Size>
+              <Height><Min>200</Min><Max>600</Max></Height>
+              <Width><Min>300</Min><Max>600</Max></Width>
+            </Size>
+            <DefaultSize><Height>320</Height><Width>400</Width></DefaultSize>
+          </Geometry>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+  </DispatchInfoList>
+</ExtensionManifest>

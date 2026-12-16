@@ -1,0 +1,11 @@
+/* Drop AI — Animate spike panel styles (diagnostic only). */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; background: #101216; color: #e8ebf0;
+  font-family: Consolas, Menlo, monospace; font-size: 12px; }
+.wrap { padding: 12px; }
+h1 { font-size: 13px; margin: 0 0 8px; font-family: -apple-system, "Segoe UI", sans-serif; }
+#out { white-space: pre-wrap; word-break: break-word; background: #0a0c0f;
+  border: 1px solid #2a3040; border-radius: 8px; padding: 10px; min-height: 120px; }
+#out.ok { color: #22b573; } #out.err { color: #e05252; }
+button { margin-top: 10px; background: #20242d; color: #e8ebf0; border: 1px solid #2e3547;
+  border-radius: 8px; padding: 8px 14px; font-size: 12px; font-weight: 700; cursor: pointer; }

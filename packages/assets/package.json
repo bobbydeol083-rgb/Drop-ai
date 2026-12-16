@@ -1,0 +1,1 @@
+{"dependencies":{"@drop-ai/common":"0.1.0"},"description":"Drop AI — asset manifest: MOGRT templates, LUTs, and B-roll library for Premiere Pro. Copyright by Dork Industry.","exports":{".":"./index.js","./place":"./place.js","./store":"./store.js"},"main":"index.js","name":"@drop-ai/assets","type":"module","version":"0.1.0"}

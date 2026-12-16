@@ -1,0 +1,69 @@
+{
+  "assetTypes": [
+    {
+      "compatibleHosts": [
+        "animate"
+      ],
+      "label": "Animate symbols",
+      "type": "animate-symbol"
+    },
+    {
+      "compatibleHosts": [
+        "premiere",
+        "animate"
+      ],
+      "label": "Music",
+      "type": "music"
+    },
+    {
+      "compatibleHosts": [
+        "premiere",
+        "animate"
+      ],
+      "label": "B-roll video",
+      "type": "broll"
+    }
+  ],
+  "builtin": true,
+  "cepPanel": {
+    "dir": "cep",
+    "dirName": "DropAIAnimate",
+    "extensionId": "com.dorkindustry.dropai.animate"
+  },
+  "description": "Drop AI control for Adobe Animate via CEP panel + JSFL: document/timeline inspection, library import, symbol placement, scriptable SWF export, and a scanned JSFL escape hatch.",
+  "hostApp": "Adobe Animate",
+  "hostId": "animate",
+  "id": "animate",
+  "integrity": {
+    "sha256": {
+      "cep/CSXS/manifest.xml": "df6256e441d7654a2878d990517c4cb9afb39f2bd0414bad0dec6e18e3d2970f",
+      "cep/css/styles.css": "9f8ac5c62ede67373fa08b7e8c9e35f3cb145f84befc62a652ac9b7b6b05b9c0",
+      "cep/index.html": "4c4ba202bf8ea775a73a9e6a44ce12a42c5574efd699612af5354b589dc4403d",
+      "cep/js/CSInterface.js": "d940cbc991553b4885d1b3b04d99c17f448041a738a12cc0b24ce688ace2d263",
+      "cep/js/main.js": "a37e3d247be0141cd67e265f5dcc38705fc4501610c9c1e572e3cb099ce6fc48",
+      "cep/jsfl/animate-lib.jsfl": "6b22b0f55b4561aebcd394b9a8cd83da123856c2844c89f18a35aaad6a562939",
+      "jsfl/animate-lib.jsfl": "6b22b0f55b4561aebcd394b9a8cd83da123856c2844c89f18a35aaad6a562939",
+      "mcp/animate-tools.js": "2e22826ada18117f54de5fd10b9c2c34aa873351d5875e75edd353f3373144ca",
+      "mcp/jsfl-danger.js": "9dba78576f5f8e15346bf0a3b4a3e456c7454f67687c0938542fda42c9854c14",
+      "spike/CSInterface.js": "d940cbc991553b4885d1b3b04d99c17f448041a738a12cc0b24ce688ace2d263",
+      "spike/CSXS/manifest.xml": "c3649402de1848ae35c299cc2e4b8c3048c0970730ced510eab50e93109db5e5",
+      "spike/index.html": "03ca736e00c0c1e0e12d3f093dfc9120050ce18cd2ec220cbbbb12cbb93d3e01",
+      "spike/jsfl/animate-lib.jsfl": "6b22b0f55b4561aebcd394b9a8cd83da123856c2844c89f18a35aaad6a562939",
+      "spike/main.js": "63753b187d544e40bf31d95dfe271758cfc91b495d2dd81f7e12d903d6cdddde",
+      "spike/styles.css": "257203d5159ebd949d849e5cc6d57a415ae4b5dc4222ddb7fb4e7ad7f24616fb",
+      "plugin.json": "2df6dbb1147e250d6a4b1ecc890f8147a4b46d13fecd87b5dc294fd18c03c9d8"
+    }
+  },
+  "jsEngine": "jsfl",
+  "manifestVersion": 1,
+  "mcp": {
+    "module": "mcp/animate-tools.js",
+    "registerExport": "registerPluginTools"
+  },
+  "minHostVersion": "21.0",
+  "name": "Adobe Animate",
+  "ui": {
+    "sectionTitle": "Adobe Animate"
+  },
+  "version": "1.0.0"
+}

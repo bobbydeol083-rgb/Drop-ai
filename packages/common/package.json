@@ -1,0 +1,1 @@
+{"description":"Shared protocol, timecode, path and token utilities for Drop AI. Copyright by Dork Industry.","exports":{".":"./index.js","./cua-task-events.js":"./cua-task-events.js","./paths":"./paths.js","./protocol":"./protocol.js","./timecode":"./timecode.js","./token":"./token.js"},"main":"index.js","name":"@drop-ai/common","type":"module","version":"0.1.0"}

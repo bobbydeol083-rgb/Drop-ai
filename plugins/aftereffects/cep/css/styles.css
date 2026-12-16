@@ -1,0 +1,48 @@
+/* Drop AI — After Effects CEP panel styles. Copyright by Dork Industry.
+   All styling lives here: index.html carries no inline styles (CSP rule). */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; height: 100%;
+  background: #16181d; color: #e8ebf0;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 13px;
+}
+.wrap { display: flex; flex-direction: column; height: 100%; padding: 12px; }
+.header { display: flex; align-items: center; margin-bottom: 8px; }
+.header .logo {
+  width: 28px; height: 28px; border-radius: 8px; flex: none;
+  background: linear-gradient(135deg, #6e56cf, #3e9bff 55%, #ff7ab8);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 14px; color: #fff;
+}
+.header .title { margin-left: 8px; }
+.header .title h1 { font-size: 14px; font-weight: 700; margin: 0; letter-spacing: .3px; }
+.header .title .mode { font-size: 10px; color: #8b93a5; }
+.header .status-dot {
+  margin-left: auto; width: 10px; height: 10px; border-radius: 50%;
+  background: #e0a93e; flex: none;
+}
+.header .status-dot.connected { background: #22b573; box-shadow: 0 0 6px rgba(34,181,115,.7); }
+.header .status-dot.disconnected { background: #e05252; }
+.status-row { display: flex; align-items: baseline; margin-bottom: 8px; }
+.status-row .port { margin-left: auto; color: #8b93a5; font-size: 11px; }
+.busy {
+  display: none; text-align: center; font-size: 10px; font-weight: 700;
+  letter-spacing: 1px; color: #e0a93e; margin-bottom: 8px;
+}
+.busy.on { display: block; }
+.log {
+  flex: 1; overflow-y: auto; background: #0f1115; border: 1px solid #2a3040;
+  border-radius: 8px; padding: 8px; font-family: Consolas, Menlo, monospace;
+  font-size: 11px; line-height: 1.5; margin-bottom: 8px;
+}
+.log .t { color: #5b6373; }
+.log .ok { color: #22b573; }
+.log .err { color: #e05252; }
+.log .info { color: #8b93a5; }
+.reconnect {
+  appearance: none; border: 1px solid #2e3547; cursor: pointer;
+  background: #20242d; color: #e8ebf0; border-radius: 8px;
+  padding: 8px; font-size: 12px; font-weight: 700;
+}
+.reconnect:hover { border-color: #3e9bff; }

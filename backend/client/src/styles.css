@@ -1,0 +1,31 @@
+/* Drop AI preset library admin — minimal clean styles. Copyright by Dork Industry. */
+:root { --bg: #f6f7f9; --card: #fff; --ink: #1a1d23; --muted: #6b7280; --accent: #4f46e5; --danger: #b42318; --line: #e5e7eb; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--ink); }
+.app header { display: flex; align-items: center; justify-content: space-between; padding: 12px 24px; background: var(--card); border-bottom: 1px solid var(--line); }
+.app header h1 { font-size: 18px; margin: 0; }
+.app nav { display: flex; gap: 8px; }
+main { padding: 24px; max-width: 1100px; margin: 0 auto; }
+.center { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+.card h1, .card h2 { margin-top: 0; }
+.muted { color: var(--muted); font-size: 13px; }
+.error { color: var(--danger); font-size: 13px; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
+.toolbar h2 { margin: 0; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.form { display: grid; gap: 10px; margin-bottom: 16px; max-width: 560px; }
+.form.row { display: flex; max-width: none; }
+label { display: grid; gap: 4px; font-size: 13px; font-weight: 600; }
+input, select, textarea { padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; font-size: 14px; }
+button { padding: 8px 16px; border-radius: 8px; border: 1px solid var(--accent); background: var(--accent); color: #fff; cursor: pointer; font-size: 14px; }
+button.ghost { background: transparent; color: var(--ink); border-color: var(--line); }
+button.small { padding: 4px 10px; font-size: 12px; }
+button.danger { background: transparent; color: var(--danger); border-color: #f6cdcd; }
+button.active { background: #3730a3; }
+table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 14px; }
+th { background: #fafbfc; font-size: 12px; text-transform: uppercase; color: var(--muted); }
+code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+.pill { display: inline-block; padding: 2px 10px; border-radius: 999px; font-size: 12px; background: #f3f4f6; color: var(--muted); }
+.pill.ok { background: #e7f6ec; color: #15803d; }

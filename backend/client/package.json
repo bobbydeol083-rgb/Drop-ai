@@ -1,0 +1,1 @@
+{"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1"},"description":"Drop AI preset library admin panel — Copyright by Dork Industry","devDependencies":{"@vitejs/plugin-react":"^4.3.4","vite":"^6.0.11"},"name":"drop-ai-preset-library-admin","private":true,"scripts":{"build":"vite build","dev":"vite --port 5174","preview":"vite preview"},"type":"module","version":"0.1.0"}
